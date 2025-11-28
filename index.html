@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abdalla Humble — Trader & Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#6495ED; /* charcoal */
+      --panel:#f0f0f0;
+      --muted:#f2f3f3;
+      --neon-start:#add8e6;
+      --neon-end:#add8e6;
+      --accent-yellow:#4169E1;
+      --glass: rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Arial,sans-serif;
+      background:linear-gradient(180deg,var(--bg),#0f0f11 60%);
+      color:#fff;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    /* container */
+    .wrap{max-width:1200px;margin:0 auto;padding:36px 24px}
+
+    /* header */
+    header{
+      display:flex;align-items:center;justify-content:space-between;padding:8px 0;
+    }
+    .logo{display:flex;align-items:center;gap:10px;font-weight:700}
+    .logo .mark{
+      /* width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,var(--neon-start),var(--neon-end));display:flex;align-items:center;justify-content:center;color:#07110a;font-weight:700;font-size:18px */
+    }
+    nav{display:flex;gap:22px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    nav a.active{color:#fff;border-bottom:3px solid var(--neon-start);padding-bottom:6px}
+
+    .cta{background:var(--accent-yellow);color:#111;padding:10px 18px;border-radius:10px;font-weight:700;box-shadow:0 8px 22px rgba(246,200,76,0.12)}
+
+    /* hero */
+    .hero{display:grid;grid-template-columns:1fr 520px;gap:28px;align-items:center;padding:48px 0}
+    .eyebrow{color:var(--neon-start);font-weight:600;margin-bottom:8px}
+    h1{font-size:64px;margin:0 0 18px;line-height:0.95;font-weight:800}
+    p.lead{color:var(--muted);max-width:520px}
+    .hero .left .btn{margin-top:26px;display:inline-block}
+
+    /* right visual */
+    .hero .visual{position:relative;display:flex;align-items:center;justify-content:center}
+    .ring{
+      width:420px;height:420px;border: radius 20px;;background:conic-gradient(from 180deg at 50% 50%, var(--neon-start), var(--neon-end));display:flex;align-items:center;justify-content:center;filter:blur(3px);
+    }
+    .ring .inner{width:360px;height:360px;border: radius 20px;;background:linear-gradient(180deg, rgba(0,0,0,0.75), rgba(0,0,0,0.55));display:flex;align-items:center;justify-content:center}
+    .portrait{width:260px;height:340px;border-radius:8px;overflow:hidden;box-shadow:0 30px 50px rgba(0,0,0,0.6);background:#222;display:flex;align-items:center;justify-content:center}
+    .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+
+    /* skill bubbles */
+    .skill{position:absolute;width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center;color:var(--neon-start);font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    .skill.top{top:40px;right:110px}
+    .skill.left{left:40px;top:180px}
+    .skill.right{right:40px;top:180px}
+    .skill.bottom{bottom:30px;left:120px}
+
+    /* cards section */
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:42px}
+    .card{background:var(--glass);backdrop-filter:blur(6px);padding:28px;border-radius:18px;box-shadow:0 8px 30px rgba(0,0,0,0.6);min-height:160px}
+    .card h3{margin:10px 0 6px}
+    .card p{color:var(--muted);margin:0}
+
+    .wide{grid-column:1/-1;display:flex;gap:28px;align-items:center}
+    .wide .text{flex:1}
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;gap:18px;padding:28px 0}
+      h1{font-size:44px}
+      .ring{width:300px;height:300px}
+      .ring .inner{width:260px;height:260px}
+      .portrait{width:220px;height:280px}
+      .cards{grid-template-columns:1fr}
+      .wide{flex-direction:column}
+    }
+
+    @media (max-width:520px){
+      .wrap{padding:18px}
+      nav{display:none}
+      .logo{gap:8px}
+      h1{font-size:36px}
+      .skill{width:44px;height:44px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="mark">G</div>
+        <div style="font-size:18px">Humble</div>
+      </div>
+
+      <nav>
+        <a class="active" href="#">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div>
+        <a class="cta" href="#contact">Contact Me</a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="left">
+        <div class="eyebrow">Introducing</div>
+        <h1>Hello<br>I'm Abdalla Humble</h1>
+        <p class="lead">Since beginning my journey as a designer Nov,20/2025 , I’ve done remote work for agencies, consulted for startups, and collaborated with talented people to create digital products.</p>
+        <a class="btn cta" href="#contact">Contact Me</a>
+      </div>
+
+      <div class="visual">
+        <div class="ring" aria-hidden>
+          <div class="inner">
+            <div class="portrait">
+              <!-- Replace this with your real portrait image -->
+              <img src="IMG-20250405-WA0008.webp" alt="Portrait">
+            </div>
+          </div>
+        </div>
+
+        <div class="skill top">Ps</div>
+        <div class="skill left">Ai</div>
+        <div class="skill right">Id</div>
+        <div class="skill bottom">Xd</div>
+      </div>
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards">
+      <div class="card">
+        <div style="font-size:14px;color:var(--neon-start);">— Product Design</div>
+        <h3>Product Design</h3>
+        <p>The technological revolution is changing aspects of how people interact with digital products and services.</p>
+      </div>
+
+      <div class="card">
+        <div style="font-size:14px;color:var(--neon-start);">— Logo Design</div>
+        <h3>Logo Design</h3>
+        <p>The technological revolution is changing aspects of brand identity and visual language.</p>
+      </div>
+
+      <div class="card wide">
+        <div class="text">
+          <div style="font-size:14px;color:var(--neon-start);">— My Skills</div>
+          <h3 style="margin-top:6px">Why Hire Me For Next Project?</h3>
+          <p style="color:var(--muted)">With several years working across startups and agencies, I bring a mix of creativity and structured problem-solving. I focus on user-centered design, fast iteration, and clear communication to deliver products that solve real problems and look great.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
